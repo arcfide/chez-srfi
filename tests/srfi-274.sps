@@ -7,7 +7,8 @@
 (import (except (rnrs (6)) list->string list->vector)
         (srfi :0)
         (srfi :64)
-        (srfi :274 base))
+        (srfi :274 base)
+        (import (only (chezscheme) import)))
 
 (cond-expand
  [(srfi :41)
