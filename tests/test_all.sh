@@ -59,6 +59,7 @@ transducers.sps
 fxmappings.sps
 srfi-160-base.sps
 srfi-160-nonbase.sps
+srfi-274.sps
 '
 
 fails='
