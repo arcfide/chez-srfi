@@ -2,13 +2,14 @@
 ;;; SPDX-License-Identifier: MIT
 ;;;
 ;;; Modifications for R6RS by D. Guthrie, Glasgow, 2026
-#!r6rs
+#!chezscheme
 
 (import (except (rnrs (6)) list->string list->vector)
+        (rnrs mutable-pairs (6))
         (srfi :0)
         (srfi :64)
         (srfi :274 base)
-        (import (only (chezscheme) import)))
+        (only (chezscheme) import))
 
 (cond-expand
  [(srfi :41)
