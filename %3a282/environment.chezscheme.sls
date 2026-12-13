@@ -23,5 +23,5 @@
 ;;; OTHER DEALINGS IN THE SOFTWARE.
 
 (library (srfi :282 environment)
-  (import (only (chezscheme) environment?))
-  (export environment?))
+  (export environment?)
+  (import (only (chezscheme) environment?)))
